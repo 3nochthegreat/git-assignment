@@ -6,7 +6,6 @@ export default function App() {
     <>
     <div>My name is enoch</div>
     <Button></Button>
-    <Button></Button>
     <Image></Image>
     <Image></Image>
     <Image></Image>
